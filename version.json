@@ -1,9 +1,9 @@
-﻿{
-    "version":  "1.0.3",
-    "release_date":  "2026-11-27",
-    "min_os":  "Windows 10",
-    "download_url":  "https://github.com/usawork2023khan-lang/auto-video-editor-releases/releases/download/v1.0.3/AutoVideoEditor_Setup.exe",
-    "sha256":  "0B186068DE90A3F3B5B0AB3893844169DDC9A0C38975A15B230946D5002D07E3",
-    "size_bytes":  256658694,
-    "release_notes":  "## AutoVideoEditor v1.0.3\n\n- New Settings page: Dark/Light themes, download and output folder locations, general preferences (saved automatically)\n- Fixed a startup crash\n- New projects now start with Auto Captions OFF and Mute Source Video Audio ON\n- Added a Home button on the Export page\n- Project cards now show real video thumbnails\n- Cleaner top bar: menus and buttons match the page you are on\n- Pipeline optimizations and stability improvements\n- Includes all v1.0.2 improvements"
+{
+    "version": "2.3.0",
+    "release_date": "2026-11-28",
+    "min_os": "Windows 10",
+    "download_url": "https://github.com/usawork2023khan-lang/auto-video-editor-releases/releases/download/v2.3.0/AutoVideoEditor_Setup.exe",
+    "sha256": "8CAD3219A12B1487D2C8C293E4ACFA6F5300792FF0D3200F021283910C6DD17B",
+    "size_bytes": 256746319,
+    "release_notes": "## Auto Video Studio v2.3.0\n\n- NEW activation keys: keys now come with a plan - 30 days, 1 month, 2 months, 3 months, or lifetime - and expire on their own when the plan ends. Old keys no longer work. If your key is rejected, message Abdullah on WhatsApp and he will send you a new key.\n- Easier activation: add your name on the activation screen, and after activating, a short one-time setup guide helps you pick your theme, folders and defaults.\n- NEW karaoke captions: turn on \"Word-by-Word Highlight\" and the word being spoken lights up in a coloured box. 10 caption templates, each with its own highlight colour.\n- Captions are burned into your single exported video - one video, one render, nothing extra.\n- Cleaner sidebar: the new Saved Projects page lists all your projects in one place - open the folder or delete old projects from there.\n- Follow Me buttons in the sidebar (Facebook, WhatsApp Channel, X) - follow Abdullah for more free software.\n- Export screen: now shows your project's real thumbnail, and the timer keeps running through every stage.\n- Brighter, clearer text on every screen."
 }
